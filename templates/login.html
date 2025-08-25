@@ -1,0 +1,250 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Login/Signup - Question Paper Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #7b2ff7, #f10707);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      animation: gradientAnimation 6s ease infinite;
+    }
+    @keyframes gradientAnimation {
+      0% {
+        background: linear-gradient(135deg, #7b2ff7, #f10707);
+      }
+      50% {
+        background: linear-gradient(135deg, #ff5f6d, #ffc3a0);
+      }
+      100% {
+        background: linear-gradient(135deg, #7b2ff7, #f10707);
+      }
+    }
+    .container {
+      position: relative;
+      background: #ffffff;
+      width: 380px;
+      padding: 40px 35px;
+      border-radius: 15px;
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transform: scale(1);
+      transition: transform 0.4s ease-in-out;
+    }
+    .container:hover {
+      transform: scale(1.05);
+    }
+    .form {
+      display: flex;
+      flex-direction: column;
+      animation: formSlideIn 1s ease-out;
+    }
+    @keyframes formSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .form h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+      font-size: 26px;
+      font-weight: 500;
+    }
+    .form .input-container {
+      position: relative;
+      margin-bottom: 20px;
+    }
+    .form input {
+      padding: 14px;
+      width: 100%;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      outline: none;
+      font-size: 16px;
+      background-color: transparent;
+      transition: border-color 0.3s ease;
+    }
+    .form input:focus {
+      border-color: #7b2ff7;
+    }
+    .form label {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      font-size: 16px;
+      color: #aaa;
+      transition: 0.3s ease all;
+    }
+    .form input:focus + label, .form input:not(:placeholder-shown) + label {
+      top: -10px;
+      left: 12px;
+      font-size: 12px;
+      color: #7b2ff7;
+    }
+    .form button {
+      padding: 14px;
+      background: #7b2ff7;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .form button:hover {
+      background-color: #5b1db4;
+    }
+    .toggle-btn {
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+      cursor: pointer;
+      margin-top: 20px;
+      text-decoration: underline;
+    }
+    .toggle-btn:hover {
+      color: #7b2ff7;
+    }
+    .password-container {
+      position: relative;
+    }
+    .password-container input {
+      padding-right: 40px;
+    }
+    .password-container .show-password {
+      position: absolute;
+      right: 10px;
+      top: 14px;
+      cursor: pointer;
+      color: #7b2ff7;
+      font-size: 18px;
+    }
+    .form input[type="submit"] {
+      background: #f10707;
+      border-radius: 10px;
+    }
+    .form input[type="submit"]:hover {
+      background: #d10606;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="form-container" class="form">
+      <h2 id="form-title">Login</h2>
+      <div class="input-container">
+        <input type="text" id="username" placeholder=" " required />
+        <label for="username">Username</label>
+      </div>
+      <div class="input-container password-container">
+        <input type="password" id="password" placeholder=" " required />
+        <label for="password">Password</label>
+        <span class="show-password" onclick="togglePasswordVisibility()">👁️</span>
+      </div>
+      <button type="submit" onclick="validateLogin()">Login</button>
+      <div class="toggle-btn" onclick="toggleForm()">Don't have an account? Sign up</div>
+    </div>
+    <div id="signup-form" class="form slide-in" style="display: none;">
+      <h2 id="signup-title">Sign Up</h2>
+      <div class="input-container">
+        <input type="text" id="new-username" placeholder=" " required />
+        <label for="new-username">Username</label>
+      </div>
+      <div class="input-container">
+        <input type="email" id="email" placeholder=" " required />
+        <label for="email">Email</label>
+      </div>
+      <div class="input-container password-container">
+        <input type="password" id="new-password" placeholder=" " required />
+        <label for="new-password">Password</label>
+        <span class="show-password" onclick="togglePasswordVisibility()">👁️</span>
+      </div>
+      <div class="input-container">
+        <input type="text" id="faculty-id" placeholder=" " required />
+        <label for="faculty-id">Faculty ID</label>
+      </div>
+      <button type="submit" onclick="validateSignup()">Sign Up</button>
+      <div class="toggle-btn" onclick="toggleForm()">Already have an account? Login</div>
+    </div>
+  </div>
+
+  <script>
+    const authorizedUsers = [
+      { username: 'professor01', password: 'password123', facultyID: 'FAC001' },
+      { username: 'professor02', password: 'password456', facultyID: 'FAC002' },
+    ];
+
+    function toggleForm() {
+      const loginForm = document.getElementById('form-container');
+      const signupForm = document.getElementById('signup-form');
+      const formTitle = document.getElementById('form-title');
+      const signupTitle = document.getElementById('signup-title');
+
+      if (loginForm.style.display === 'none') {
+        loginForm.style.display = 'block';
+        signupForm.style.display = 'none';
+        formTitle.textContent = 'Login';
+        signupTitle.textContent = 'Sign Up';
+      } else {
+        loginForm.style.display = 'none';
+        signupForm.style.display = 'block';
+      }
+    }
+
+    function togglePasswordVisibility() {
+      const passwordField = document.getElementById('password') || document.getElementById('new-password');
+      const type = passwordField.type === 'password' ? 'text' : 'password';
+      passwordField.type = type;
+    }
+
+    function validateLogin() {
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+
+      const user = authorizedUsers.find(u => u.username === username && u.password === password);
+      
+      if (!username || !password) {
+        alert('Please fill in all fields');
+      } else if (user) {
+        alert('Logged in successfully');
+        // Redirect to the main app after successful login
+      } else {
+        alert('Invalid credentials');
+      }
+    }
+
+    function validateSignup() {
+      const username = document.getElementById('new-username').value;
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('new-password').value;
+      const facultyID = document.getElementById('faculty-id').value;
+
+      if (!username || !email || !password || !facultyID) {
+        alert('Please fill in all fields');
+      } else {
+        // In real-world, you would validate faculty ID with a server and save credentials
+        alert('Signed up successfully');
+        toggleForm();  // Switch to login form after successful sign up
+      }
+    }
+  </script>
+</body>
+</html> -->

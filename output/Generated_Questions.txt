@@ -1,0 +1,47 @@
+1. What is the main advantage of using Virtual Reality (VR) in medical training for surgeries and emergency responses?
+   a) It allows cheap and quick access to realistic surgical environments
+   b) It helps trainees rehearse complex procedures without risking patient safety
+   c) It reduces the need for traditional classroom learning
+   d) It requires less investment in equipment and technology
+
+2. Which of the following is a primary role of VR in medical training for emergency responses?
+   a) Simulating surgeries that are typically conducted in emergency settings
+   b) Helping trainees develop cognitive thinking and problem-solving skills
+   c) Building fine motor skills essential for complex surgeries
+   d) Creating high-stress scenarios for practicing emergency responses
+
+3. What is the possible impact of using VR in medical training on surgical outcomes and error rates among trainees?
+   a) It would likely increase surgical errors and complications
+   b) There would be no noticeable difference in surgical outcomes and errors
+   c) It might reduce surgical outcomes and error rates
+   d) It would not affect surgical outcomes and errors
+
+4. What is the primary advantage of repeating VR simulations in medical training?
+   a) More exposure encourages emotional distancing from surgical procedures
+   b) It enables trainees to practice repeatedly without contributing to hospital costs
+   c) It equips trainees to handle rare and complex surgical cases quickly and confidently
+   d) It helps build technical proficiency and boosts trainee confidence
+
+5. How can VR help emerging medical professionals in professional environments that are overly demanding and fast-paced?
+   a) By offering complete elimination of traditional learning methods
+   b) By providing realistic, high-pressure training scenarios that help prepare trainees for the real world
+   c) By allowing learners to practice procedures at their own convenient pace
+   d) By offering real-time feedback, thereby improving learner performance
+
+6. Consider the Mayo Clinic VR training program - which of the following outcomes is incorrectly described in the case study?
+   a) Trainees reported a substantial increase in both their confidence and competence levels following their engagement with the VR simulations
+   b) The program led to decreased training times, as residents became proficient more quickly through repeated practice in VR
+   c) The improved outcomes associated with VR-trained residents led to decreased costs due to hospital efficiency optimization
+   d) The initial investment in VR technology was a limited and unnoticeable expense
+
+7. What is the primary reason for establishing standardized training protocols for VR in medical education?
+   a) To ensure that the benefits of VR training are consistently realized across different professional environments
+   b) To reduce the resistance of educators and trainees who prefer traditional methods
+   c) To reduce the financial barriers for some institutions from adopting this technology
+   d) To create a diverse array of scenarios that professional environments might encounter over the course of a career
+
+8. Which of the following is not a possible continued improvement in the field of VR training in medicine, as mentioned in the case study?
+   a) Establishing training programs based on the successful VR training program at the Mayo Clinic
+   b) Researching and developing new emerging medical challenges that professional environments might encounter
+   c) Performing further studies on the long-term impact of VR training on real-life surgical performance
+   d) Investing cheaply in VR technology to overhaul traditional medical training methods
